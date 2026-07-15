@@ -9,6 +9,7 @@ def main():
     parser.add_argument("-o", "--output", help="output file path (default: stdout)")
     parser.add_argument("-f", "--format", choices=["json"], default="json", help="output format")
     parser.add_argument("-p", "--pretty", action="store_true", help="pretty print json with indentation")
+    parser.add_argument("-p", "--pretty", action="store_true", help="pretty print json with indentation")
     args = parser.parse_args()
 
     try:
