@@ -8,6 +8,7 @@ def main():
     parser.add_argument("input", help="path to the CSV file")
     parser.add_argument("-o", "--output", help="output file path (default: stdout)")
     parser.add_argument("-f", "--format", choices=["json"], default="json", help="output format")
+    parser.add_argument("-p", "--pretty", action="store_true", help="pretty print json with indentation")
     args = parser.parse_args()
 
     try:
@@ -19,7 +20,8 @@ def main():
         print(f"error: {e}", file=sys.stderr)
         sys.exit(1)
 
-    result = to_json(transactions, args.output)
+    import json as _json
+    result = _json.dumps(transactions, indent=2) if args.pretty else to_json(transactions, args.output)
     if not args.output:
         print(result)
 
