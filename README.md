@@ -1,8 +1,14 @@
 # txparser
 
-parse bank statement CSVs into categorized JSON output.
+<p align="left">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776ab">
+  <img alt="Input" src="https://img.shields.io/badge/input-Bank%20CSV-2b6cb0">
+  <img alt="Output" src="https://img.shields.io/badge/output-Categorized%20JSON-2ea44f">
+</p>
 
-## install
+Deterministic bank-statement CSV parser and rule-based transaction categorizer outputting structured JSON with automatic delimiter detection (comma, tab, pipe).
+
+## Installation
 
 ```bash
 pip install -e .
